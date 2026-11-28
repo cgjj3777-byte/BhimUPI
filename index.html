@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BHIM UPI — UI Demo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">B</div>
+        <div><strong>BHIM UPI</strong><small>Frontend concept</small></div>
+      </div>
+      <button class="icon-button" aria-label="Notifications" id="notificationBtn">♧<span class="dot"></span></button>
+    </header>
+
+    <div class="demo-banner"><span>DEMO MODE</span> Sample data only · No real payments</div>
+
+    <main>
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">GOOD AFTERNOON</p>
+          <h1>Hello, <span>there!</span> 👋</h1>
+          <p class="subtext">What would you like to do today?</p>
+        </div>
+        <div class="avatar">U</div>
+      </section>
+
+      <section class="balance-card">
+        <div class="balance-top"><span>Demo account balance</span><button id="toggleBalance" class="text-button">Hide</button></div>
+        <div class="balance-amount" id="balanceAmount">₹ 8,420.50</div>
+        <div class="balance-foot"><span class="status-dot"></span> Sample balance <span class="card-chip">•••• 2048</span></div>
+        <div class="balance-decoration" aria-hidden="true">₹</div>
+      </section>
+
+      <section class="quick-actions">
+        <button class="action" data-action="Scan QR"><span class="action-icon scan">▦</span><span>Scan & Pay</span></button>
+        <button class="action" data-action="Send Money"><span class="action-icon send">↗</span><span>Send Money</span></button>
+        <button class="action" data-action="Request Money"><span class="action-icon request">↓</span><span>Request</span></button>
+        <button class="action" data-action="Bank Balance"><span class="action-icon bank">▤</span><span>Bank Balance</span></button>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><h2>People</h2><button class="link-button" id="allPeople">See all</button></div>
+        <div class="people-list">
+          <button class="person" data-person="Aarav"><span class="person-avatar purple">A</span><span>Aarav</span></button>
+          <button class="person" data-person="Maya"><span class="person-avatar coral">M</span><span>Maya</span></button>
+          <button class="person" data-person="Rohan"><span class="person-avatar teal">R</span><span>Rohan</span></button>
+          <button class="person" data-person="Diya"><span class="person-avatar yellow">D</span><span>Diya</span></button>
+          <button class="person" data-person="Kabir"><span class="person-avatar blue">K</span><span>Kabir</span></button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><h2>Recent activity</h2><button class="link-button" id="viewHistory">View history</button></div>
+        <div class="transactions">
+          <div class="transaction"><span class="tx-icon received">↓</span><div class="tx-details"><strong>From Maya Sharma</strong><small>Today · 12:42 PM</small></div><div class="tx-amount positive">+ ₹450</div></div>
+          <div class="transaction"><span class="tx-icon paid">↗</span><div class="tx-details"><strong>To Coffee Corner</strong><small>Today · 10:18 AM</small></div><div class="tx-amount">− ₹180</div></div>
+          <div class="transaction"><span class="tx-icon received">↓</span><div class="tx-details"><strong>From Aarav Singh</strong><small>Yesterday · 7:30 PM</small></div><div class="tx-amount positive">+ ₹250</div></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="Home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-tab="Payments"><span>↔</span><small>Payments</small></button>
+      <button class="nav-item" data-tab="Rewards"><span>☆</span><small>Rewards</small></button>
+      <button class="nav-item" data-tab="Profile"><span>◉</span><small>Profile</small></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
